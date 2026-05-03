@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: system
+  datasource:
+    url: jdbc:postgresql://localhost:5432/flashsaledb
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+    schemas: public   # Schema mặc định của PostgreSQL
+jwt:
+  secret: K7gNU3sdo+OL0wNhqoVWhr3g6s1xYv72ol/pe/Unols= # Chạy lệnh này trong terminal:  openssl rand -base64 32
+  expiration: 86400000        # 1000 * 60 * 60 * 24 * 1 = 1 ngày
+  refresh-expiration: 604800000  # 1000 * 60 * 60 * 24 * 7 = 7 ngày
