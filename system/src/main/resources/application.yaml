@@ -6,6 +6,10 @@ spring:
     username: postgres
     password: admin
     driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
 
   flyway:
     enabled: true

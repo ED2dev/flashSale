@@ -89,6 +89,7 @@ public class GlobalExceptionHandler {
     public ResponseEntity<ErrorResponse> handleGeneral(
             Exception ex,
             HttpServletRequest request) {
+        ex.printStackTrace();
         return ResponseEntity.status(500).body(new ErrorResponse(
                 500,
                 "Internal Server Error",
