@@ -1,7 +1,7 @@
 package com.flashsale.system.users.enity;
 
-import com.flashsale.system.common.Enum.Auth_provider;
-import com.flashsale.system.common.Enum.RoleEnum;
+import com.flashsale.system.common.enums.Auth_provider;
+import com.flashsale.system.common.enums.RoleEnum;
 import com.flashsale.system.common.entity.BaseEntity;
 import jakarta.persistence.*;
 import lombok.*;

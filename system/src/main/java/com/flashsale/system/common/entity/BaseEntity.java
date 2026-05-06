@@ -16,14 +16,14 @@ import java.util.UUID;
 @Setter
 public class BaseEntity {
     @Id
-    @GeneratedValue(strategy = GenerationType.UUID)  // ✅ sửa từ IDENTITY
+    @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
     @CreatedDate
-    @Column(name = "created_at", updatable = false)  // ✅ thêm @Column
-    private Instant createdAt;                        // ✅ đổi tên camelCase
+    @Column(name = "created_at", updatable = false)
+    private Instant createdAt;
 
     @LastModifiedDate
-    @Column(name = "updated_at")                     // ✅ thêm @Column
+    @Column(name = "updated_at")
     private Instant updatedAt;
 }
