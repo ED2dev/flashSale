@@ -12,5 +12,5 @@ import java.util.UUID;
 public interface ProductRepository extends JpaRepository<ProductEntity, UUID>, JpaSpecificationExecutor<ProductEntity> {
     Optional<ProductEntity> findBySlugAndIsActiveTrue(String slug);
 
-    boolean existBySlug(String slug);
+    boolean existsBySlug(String slug);
 }

@@ -56,7 +56,7 @@ public class ProductService implements ProductServiceImpl {
     public ProductDto create(ProductDto dto) {
         CategoryEntity category = categoryOrElseThrow(dto.getCategory().getId());
 
-        String slug = SlugUtils.uniqueSlug(dto.getName(), repo::existBySlug);
+        String slug = SlugUtils.uniqueSlug(dto.getName(), repo::existsBySlug);
 
         ProductEntity product = ProductEntity.create(
                 dto.getName(),
@@ -81,7 +81,7 @@ public class ProductService implements ProductServiceImpl {
         ProductEntity entity = productOrElseThrow(id);
 
         if(dto.getName() != null){
-            String slug = SlugUtils.uniqueSlug(dto.getName(), s -> repo.existBySlug(s) && !s.equals(entity.getSlug()));
+            String slug = SlugUtils.uniqueSlug(dto.getName(), s -> repo.existsBySlug(s) && !s.equals(entity.getSlug()));
             entity.setName(dto.getName());
             entity.setSlug(slug);
         }

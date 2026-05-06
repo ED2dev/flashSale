@@ -5,7 +5,9 @@ import com.flashsale.system.products.dto.ProductDto;
 import com.flashsale.system.products.entity.ProductEntity;
 import com.flashsale.system.products.mapper.impl.ProductMapperImpl;
 import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Component;
 
+@Component
 @RequiredArgsConstructor
 public class ProductMapper implements ProductMapperImpl {
 

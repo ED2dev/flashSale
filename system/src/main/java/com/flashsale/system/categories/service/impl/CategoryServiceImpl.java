@@ -1,7 +1,6 @@
-package com.flashsale.system.categories.service;
+package com.flashsale.system.categories.service.impl;
 
 import com.flashsale.system.categories.dto.CategoryDto;
-import com.flashsale.system.categories.entity.CategoryEntity;
 import com.flashsale.system.categories.specification.CategoryFilter;
 import org.springframework.data.domain.Page;
 

@@ -1,0 +1,70 @@
+terminal :
+	command:
+		- psql -U postgres
+
+	tạo database:
+		- CREATE DATABASE db_name;
+
+	xem lịch sử tạo:
+		- \l
+
+	kết nối tới database:
+		- \c dbname
+
+	kiểm tra version:
+		- select version();
+
+	tạo table:
+		CREATE TABLE test_table (
+		    id SERIAL PRIMARY KEY,
+		    name VARCHAR(100)
+		);
+
+	tạo schema:
+		- CREATE SCHEMA inventory;
+
+	xem danh sách schema:
+		- \dn
+
+	tạo table trong schema mới:
+		CREATE TABLE inventory.products (
+		    id SERIAL PRIMARY KEY,
+		    name VARCHAR(100),
+		    price NUMERIC(10,2)
+		);
+
+
+	xem danh sách toàn bộ table:
+		- \dt;
+
+	xem danh table schema cụ thể:
+		- \dt schema_name.*
+
+	drop table:
+		- DROP TABLE table_name;
+
+	drop table trong schema cụ thể:
+		- DROP TABLE schema_name.table_name;
+
+	drop table trong schema kiểm tra nếu table tồn tại (tránh lỗi):
+		- DROP TABLE IF EXISTS schema_name.table_name;
+
+	drop schema (đảm bảo đã xóa hết các table):
+		- DROP SCHEMA schema_name;
+
+	drop schema và toàn bộ object bên trong:
+		- DROP SCHEMA schema_name CASCADE;
+
+	drop schema và toàn bộ object bên trong (an toàn hơn):
+		- DROP SCHEMA IF EXISTS schema_name CASCADE;
+
+
+
+DBeaver :
+	- Kết nối postgres:
+		- Connections + Create + Connection + PostgreSQL
+		Host: localhost
+		Port: 5432
+		Database: db_name
+		Username: postgres
+		Password: (mật khẩu bạn đặt)

@@ -5,6 +5,7 @@ import com.flashsale.system.categories.dto.CategoryDto;
 import com.flashsale.system.categories.entity.CategoryEntity;
 import com.flashsale.system.categories.mapper.CategoryMapper;
 import com.flashsale.system.categories.repository.CategoryRepository;
+import com.flashsale.system.categories.service.impl.CategoryServiceImpl;
 import com.flashsale.system.categories.specification.CategoryFilter;
 import com.flashsale.system.categories.specification.CategorySpecification;
 import com.flashsale.system.exception.ResourceNotFoundException;
@@ -45,7 +46,7 @@ public class CategoryService implements CategoryServiceImpl {
     }
 
     public CategoryDto create(CategoryDto dto){
-        String slug = SlugUtils.uniqueSlug(dto.getName(), repo::exitsBySlug);
+        String slug = SlugUtils.uniqueSlug(dto.getName(), repo::existsBySlug);
         CategoryEntity.CategoryEntityBuilder builder = CategoryEntity.builder()
                 .name(dto.getName())
                 .slug(slug);

@@ -1,7 +1,7 @@
 package com.flashsale.system.products.entity;
 
 import com.flashsale.system.categories.entity.CategoryEntity;
-import com.flashsale.system.product_images.entity.ProductImagesEntity;
+import com.flashsale.system.common.entity.BaseEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -16,7 +16,7 @@ import java.util.List;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-public class ProductEntity {
+public class ProductEntity extends BaseEntity {
     private String name;
     private String slug;
     private String description;
@@ -34,8 +34,8 @@ public class ProductEntity {
     @JoinColumn(name = "category_id", nullable = false)
     private CategoryEntity category;
 
-    @OneToMany(mappedBy = "product", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<ProductImagesEntity> images = new ArrayList<>();
+//    @OneToMany(mappedBy = "product", cascade = CascadeType.ALL, orphanRemoval = true)
+//    private List<ProductImagesEntity> images = new ArrayList<>();
 
     public static ProductEntity create(
             String name,
