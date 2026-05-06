@@ -1,8 +1,7 @@
 package com.flashsale.system.users.dto;
 
-import com.flashsale.system.global.Enum.Auth_provider;
-import com.flashsale.system.global.Enum.RoleEnum;
-import com.flashsale.system.global.entity.BaseDTO;
+import com.flashsale.system.common.Enum.RoleEnum;
+import com.flashsale.system.common.entity.BaseDTO;
 import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;

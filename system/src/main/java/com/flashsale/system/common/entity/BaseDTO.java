@@ -1,4 +1,4 @@
-package com.flashsale.system.global.entity;
+package com.flashsale.system.common.entity;
 
 import java.time.Instant;
 import java.util.UUID;
