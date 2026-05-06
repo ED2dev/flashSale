@@ -1,6 +1,6 @@
 package com.flashsale.system.security.entity;
 
-import com.flashsale.system.global.entity.BaseEntity;
+import com.flashsale.system.common.entity.BaseEntity;
 import com.flashsale.system.users.enity.UserEntity;
 import jakarta.persistence.*;
 import lombok.*;
